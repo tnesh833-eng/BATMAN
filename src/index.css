@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #0B1320;
+  --color-obsidian-card: #121E30;
+  --color-alabaster: #F7F9FC;
+  --color-mist: #EEF3F8;
+  --color-teal-deep: #0F766E;
+  --color-teal-bridge: #14B8A6;
+  --color-teal-glow: #2DD4BF;
+  --color-ink: #0F172A;
+  --color-slate-muted: #475569;
+  --color-border-hairline: #DCE3EE;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #F7F9FC;
+    color: #0F172A;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.hero-aurora {
+  background:
+    radial-gradient(65% 55% at 50% 0%, rgba(20, 184, 166, 0.20) 0%, rgba(11, 19, 32, 0) 70%),
+    radial-gradient(45% 45% at 85% 22%, rgba(56, 189, 248, 0.14) 0%, rgba(11, 19, 32, 0) 75%),
+    radial-gradient(40% 45% at 15% 75%, rgba(15, 118, 110, 0.16) 0%, rgba(11, 19, 32, 0) 75%),
+    #0B1320;
+}
+
+.hero-bridge-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.glow-button {
+  box-shadow: 0 12px 32px -10px rgba(20, 184, 166, 0.55);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.glow-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 40px -10px rgba(45, 212, 191, 0.7);
+}

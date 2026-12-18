@@ -1,0 +1,6 @@
+{
+  "name": "IDEA BRIDGE",
+  "description": "Connect ideas and create possibilities. Discover verified internships, free courses, hackathons, scholarships, video application guides, and web development services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
